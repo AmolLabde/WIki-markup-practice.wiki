@@ -1,9 +1,9 @@
 ### Summary
 
-Here you can find the features provided by the calculator.
+Here you can find the features provided by the Calculator.
 ### Detailed Overview
 
-You can use the calculator:
+You can use the Calculator:
 * Sum up numbers
 * Divide numbers
 * Multiply numbers...
